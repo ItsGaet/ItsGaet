@@ -8,25 +8,22 @@
 </p>
 
 ```yaml
-# operator.yaml
-name:      Gaetano Abbaticchio
-role:      Senior Trainer & Consultant @ Desotech
-clearance:
-  - Broadcom Knight        # VCF Automation
-  - vExpert 2026
-  - Microsoft Certified Trainer
-modules:   [VMware VCF, Kubernetes, Azure, Docker, Python, TypeScript, LLM/RAG]
-status:    building in public → substack.com/@itsgaet
+# case_file.yaml
+name:     Gaetano Abbaticchio
+works_at: Desotech — Senior Trainer & Consultant
+badges:   [Broadcom Knight · VCF Automation, vExpert 2026, Microsoft Certified Trainer]
+stack:    [VMware VCF, Kubernetes, Azure, Docker, Python, TypeScript, LLM/RAG]
+writing:  substack.com/@itsgaet
 ```
 
-### ⚡ Active missions
+### What I do
 
-- 🎓 **Training** — hands-on courses on VMware Cloud Foundation, Kubernetes, cloud and AI. Labs first, slides second.
-- 🛠️ **Consulting** — VCF Automation and platform engineering at [Desotech](https://www.deso.tech).
-- 🧪 **Lab notes** — every post on [Substack](https://substack.com/@itsgaet) is broken and fixed in my lab before it ships.
+- **Training** — courses on VMware Cloud Foundation, Kubernetes, cloud and AI. More lab than slides.
+- **Consulting** — VCF Automation and platform engineering with [Desotech](https://www.deso.tech). Usually when something has stopped working.
+- **Writing** — field notes on [Substack](https://substack.com/@itsgaet): what I broke and fixed in my lab, so you don't have to.
 
-### 📡 Open a channel
+### Get in touch
 
-Courses, consulting, a talk at your meetup, or a question about something you read: **g.abbaticchio@desotech.it**
+Training, consulting, a talk for your meetup, or a question about a post: **g.abbaticchio@desotech.it**
 
-<sub>`> suit up. ship it. teach it.`</sub>
+<sub>`> most answers are in the logs. most people don't read them.`</sub>

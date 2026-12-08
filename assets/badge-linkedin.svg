@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="206" height="32" viewBox="0 0 206 32" role="img" aria-label="LINKEDIN: open channel">
-  <rect x=".5" y=".5" width="205" height="31" rx="4" fill="#060d16" stroke="#38e1ff" stroke-opacity=".6"/>
-  <rect x="96" y="1" width="109" height="30" rx="3" fill="#38e1ff" fill-opacity=".12"/>
-  <path d="M96 6v20" stroke="#38e1ff" stroke-opacity=".5"/>
-  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" y="20">
-    <text x="12" y="20.5" fill="#38e1ff" font-weight="700" letter-spacing="1.8">LINKEDIN</text>
-    <text x="108" y="20.5" fill="#e6f7ff">open channel</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="64" viewBox="0 0 180 64" role="img" aria-label="LINKEDIN: connect">
+  <path d="M14 .5H175.5a4 4 0 0 1 4 4V59.5a4 4 0 0 1-4 4H14L.5 50V14z" fill="#0b0b0b" stroke="#2b2b2b"/>
+  <path d="M14 .5L.5 14V50L14 63.5" fill="none" stroke="#e01e2b" stroke-width="1.5"/>
+  <circle cx="16" cy="32.0" r="4" fill="#050505" stroke="#3a3a3a"/>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <text x="32" y="20" font-size="9.5" letter-spacing="2.2" fill="#e01e2b">EXHIBIT B</text>
+    <text x="32" y="39" font-size="15" font-weight="700" letter-spacing="1.5" fill="#f2f2f2">LINKEDIN</text>
+    <text x="32" y="54" font-size="10.5" fill="#8a8a8a">connect</text>
+    <text x="166" y="39" font-size="14" text-anchor="end" fill="#e01e2b">→</text>
   </g>
 </svg>
