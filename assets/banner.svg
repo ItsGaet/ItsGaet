@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Gaetano Abbaticchio — system online: Broadcom Knight, vExpert 2026, Microsoft Certified Trainer. Cloud platforms, Kubernetes and AI.">
+  <defs>
+    <radialGradient id="bg" cx="22%" cy="50%" r="80%">
+      <stop offset="0" stop-color="#0c2233"/>
+      <stop offset=".55" stop-color="#060d16"/>
+      <stop offset="1" stop-color="#03060b"/>
+    </radialGradient>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".35" stop-color="#9ff3ff"/>
+      <stop offset=".7" stop-color="#38e1ff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#38e1ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38e1ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#38e1ff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#38e1ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38e1ff"/>
+      <stop offset="1" stop-color="#ffb703"/>
+    </linearGradient>
+    <pattern id="hex" width="28" height="48.5" patternUnits="userSpaceOnUse" patternTransform="scale(.8)">
+      <path d="M14 0l14 8.08v16.17L14 32.33 0 24.25V8.08zM14 32.33v16.17" fill="none" stroke="#38e1ff" stroke-opacity=".06"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="420" rx="18"/></clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .c { fill: #38e1ff; } .g { fill: #ffb703; } .d { fill: #5b7a8c; } .w { fill: #e6f7ff; }
+    .boot { opacity: 0; animation: boot .35s ease-out forwards; }
+    .b1 { animation-delay: .4s } .b2 { animation-delay: .9s } .b3 { animation-delay: 1.4s } .b4 { animation-delay: 1.9s } .b5 { animation-delay: 2.6s }
+    .fill { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: fill 2.2s 2s cubic-bezier(.2,.8,.2,1) forwards; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-in-out infinite; }
+    .blink { animation: blink 1s steps(1) infinite; }
+    .scan { animation: scan 6s linear infinite; }
+    @keyframes boot { from { opacity: 0; transform: translateX(-8px) } to { opacity: 1; transform: none } }
+    @keyframes fill { to { transform: scaleX(1) } }
+    @keyframes pulse { 0%,100% { opacity: .85; transform: scale(1) } 50% { opacity: 1; transform: scale(1.08) } }
+    @keyframes blink { 50% { opacity: 0 } }
+    @keyframes scan { from { transform: translateY(-140px) } to { transform: translateY(560px) } }
+    @media (prefers-reduced-motion: reduce) {
+      .boot { animation: none; opacity: 1 } .fill { animation: none; transform: none }
+      .pulse, .blink, .scan { animation: none }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <rect width="1200" height="420" fill="url(#hex)"/>
+    <rect class="scan" y="0" width="1200" height="140" fill="url(#sweep)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="419" rx="18" fill="none" stroke="#38e1ff" stroke-opacity=".25"/>
+
+  <!-- HUD corner brackets -->
+  <g fill="none" stroke="#38e1ff" stroke-width="2" stroke-opacity=".8">
+    <path d="M24 60V24h36"/><path d="M1176 60V24h-36"/>
+    <path d="M24 360v36h36"/><path d="M1176 360v36h-36"/>
+  </g>
+
+  <!-- top status strip -->
+  <g class="mono" font-size="13" letter-spacing="2">
+    <text x="76" y="40" class="c">ITSGAET.OS v26.12</text>
+    <text x="300" y="40" class="d">// LOC: ITALY</text>
+    <text x="470" y="40" class="d">// PWR: 100%</text>
+    <text x="1124" y="40" text-anchor="end" class="g">● SYSTEM ONLINE<tspan class="blink"> _</tspan></text>
+  </g>
+
+  <!-- REACTOR -->
+  <g transform="translate(230 222)">
+    <circle r="150" fill="none" stroke="#38e1ff" stroke-opacity=".12"/>
+    <!-- outer tick ring -->
+    <g>
+      <circle r="138" fill="none" stroke="#38e1ff" stroke-width="10" stroke-opacity=".55" stroke-dasharray="2 9.5"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/>
+    </g>
+    <!-- segmented ring, counter-rotating -->
+    <g>
+      <circle r="116" fill="none" stroke="#38e1ff" stroke-width="3" stroke-dasharray="120 62" stroke-linecap="round" filter="url(#glow)"/>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+    </g>
+    <!-- gold arc -->
+    <g>
+      <circle r="100" fill="none" stroke="#ffb703" stroke-width="2" stroke-dasharray="60 568" stroke-linecap="round"/>
+      <circle r="100" fill="none" stroke="#ffb703" stroke-width="2" stroke-dasharray="30 598" stroke-dashoffset="-314" stroke-linecap="round"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+    </g>
+    <!-- coil segments -->
+    <g fill="none" stroke="#9ff3ff" stroke-width="12" stroke-opacity=".8">
+      <circle r="80" stroke-dasharray="22 19.9"/>
+    </g>
+    <circle r="66" fill="none" stroke="#38e1ff" stroke-opacity=".6"/>
+    <!-- triangle -->
+    <path d="M0-56L48.5 28H-48.5Z" fill="none" stroke="#38e1ff" stroke-width="2" stroke-opacity=".7"/>
+    <!-- core -->
+    <circle class="pulse" r="58" fill="url(#core)"/>
+    <text y="10" text-anchor="middle" class="sans" font-size="30" font-weight="800" fill="#03111a" letter-spacing="1">GA</text>
+    <!-- readouts -->
+    <g class="mono" font-size="11" letter-spacing="1.5">
+      <text x="-150" y="-158" class="d">CORE.TEMP 36.6°</text>
+      <text x="150" y="170" text-anchor="end" class="d">OUTPUT ∞ / CAFFEINE OK</text>
+    </g>
+  </g>
+
+  <!-- connector line -->
+  <path d="M386 222H450l18-18" fill="none" stroke="#38e1ff" stroke-opacity=".5"/>
+  <circle cx="468" cy="204" r="3" class="c"/>
+
+  <!-- IDENT -->
+  <g transform="translate(486 0)">
+    <text x="0" y="106" class="mono c" font-size="14" letter-spacing="4">OPERATOR IDENTIFIED</text>
+    <text x="0" y="158" class="sans w" font-size="50" font-weight="800" letter-spacing="1" filter="url(#glow)">GAETANO ABBATICCHIO</text>
+    <text x="0" y="190" class="sans g" font-size="19" font-weight="600" letter-spacing="3">TRAINER · CONSULTANT · BUILDER</text>
+
+    <g class="mono" font-size="17">
+      <text x="0" y="238" class="boot b1"><tspan class="c">[ OK ]</tspan><tspan class="w"> Broadcom Knight</tspan><tspan class="d"> ── VCF Automation</tspan></text>
+      <text x="0" y="264" class="boot b2"><tspan class="c">[ OK ]</tspan><tspan class="w"> vExpert</tspan><tspan class="d"> ── 2026</tspan></text>
+      <text x="0" y="290" class="boot b3"><tspan class="c">[ OK ]</tspan><tspan class="w"> Microsoft Certified Trainer</tspan></text>
+      <text x="0" y="316" class="boot b4"><tspan class="g">[ >> ]</tspan><tspan class="w"> loading</tspan><tspan class="d"> Kubernetes · Cloud · LLM apps</tspan></text>
+    </g>
+
+    <!-- progress -->
+    <rect x="0" y="338" width="560" height="6" rx="3" fill="#38e1ff" fill-opacity=".12"/>
+    <rect class="fill" x="0" y="338" width="560" height="6" rx="3" fill="url(#bar)"/>
+    <text x="0" y="370" class="mono boot b5" font-size="13" letter-spacing="2"><tspan class="d">NEXT TRANSMISSION →</tspan><tspan class="c"> substack.com/@itsgaet</tspan></text>
+  </g>
+</svg>
