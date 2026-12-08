@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="278" height="32" viewBox="0 0 278 32" role="img" aria-label="SUBSTACK: incoming transmissions">
+  <rect x=".5" y=".5" width="277" height="31" rx="4" fill="#060d16" stroke="#38e1ff" stroke-opacity=".6"/>
+  <rect x="96" y="1" width="181" height="30" rx="3" fill="#38e1ff" fill-opacity=".12"/>
+  <path d="M96 6v20" stroke="#38e1ff" stroke-opacity=".5"/>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" y="20">
+    <text x="12" y="20.5" fill="#38e1ff" font-weight="700" letter-spacing="1.8">SUBSTACK</text>
+    <text x="108" y="20.5" fill="#e6f7ff">incoming transmissions</text>
+  </g>
+</svg>

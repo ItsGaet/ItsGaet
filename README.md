@@ -1,10 +1,10 @@
 <img src="assets/banner.svg" alt="Gaetano Abbaticchio — system online: Broadcom Knight, vExpert 2026, Microsoft Certified Trainer. Cloud platforms, Kubernetes and AI." width="100%" />
 
 <p align="center">
-  <a href="https://substack.com/@itsgaet"><img src="https://img.shields.io/badge/SUBSTACK-incoming_transmissions-38E1FF?style=for-the-badge&logo=substack&logoColor=38E1FF&labelColor=060D16" alt="Substack" /></a>
-  <a href="https://linkedin.com/in/itsgaet"><img src="https://img.shields.io/badge/LINKEDIN-open_channel-38E1FF?style=for-the-badge&logo=linkedin&logoColor=38E1FF&labelColor=060D16" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/Gae_Abba"><img src="https://img.shields.io/badge/X-@Gae__Abba-38E1FF?style=for-the-badge&logo=x&logoColor=38E1FF&labelColor=060D16" alt="X" /></a>
-  <a href="https://www.deso.tech"><img src="https://img.shields.io/badge/DESOTECH-hire_the_suit-FFB703?style=for-the-badge&labelColor=060D16" alt="Desotech" /></a>
+  <a href="https://substack.com/@itsgaet"><img src="assets/badge-substack.svg" alt="Substack" /></a>
+  <a href="https://linkedin.com/in/itsgaet"><img src="assets/badge-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/Gae_Abba"><img src="assets/badge-x.svg" alt="X" /></a>
+  <a href="https://www.deso.tech"><img src="assets/badge-desotech.svg" alt="Desotech" /></a>
 </p>
 
 ```yaml
