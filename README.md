@@ -1,10 +1,10 @@
-<img src="assets/banner.svg" alt="Gaetano Abbaticchio — system online: Broadcom Knight, vExpert 2026, Microsoft Certified Trainer. Cloud platforms, Kubernetes and AI." width="100%" />
+<img src="assets/noir-banner.svg" alt="Gaetano Abbaticchio — system online: Broadcom Knight, vExpert 2026, Microsoft Certified Trainer. Cloud platforms, Kubernetes and AI." width="100%" />
 
 <p align="center">
-  <a href="https://substack.com/@itsgaet"><img src="assets/badge-substack.svg" alt="Substack" /></a>
-  <a href="https://linkedin.com/in/itsgaet"><img src="assets/badge-linkedin.svg" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/Gae_Abba"><img src="assets/badge-x.svg" alt="X" /></a>
-  <a href="https://www.deso.tech"><img src="assets/badge-desotech.svg" alt="Desotech" /></a>
+  <a href="https://substack.com/@itsgaet"><img src="assets/noir-substack.svg" alt="Substack" /></a>
+  <a href="https://linkedin.com/in/itsgaet"><img src="assets/noir-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/Gae_Abba"><img src="assets/noir-x.svg" alt="X" /></a>
+  <a href="https://www.deso.tech"><img src="assets/noir-desotech.svg" alt="Desotech" /></a>
 </p>
 
 ```yaml
